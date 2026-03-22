@@ -1,0 +1,1 @@
+cd "g:\NEO Projects\Deep Space Image Denoising via Conditional Diffusion Models" && python test_suite\verify_implementation.py

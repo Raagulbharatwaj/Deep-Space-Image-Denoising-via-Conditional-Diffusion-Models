@@ -1,0 +1,1 @@
+powershell -Command "Get-Content -Path 'g:\NEO Projects\Deep Space Image Denoising via Conditional Diffusion Models\src\model.py' -TotalCount 100"
