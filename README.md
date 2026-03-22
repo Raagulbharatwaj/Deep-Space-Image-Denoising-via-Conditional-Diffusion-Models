@@ -1,5 +1,7 @@
 # Conditional Denoising Diffusion Probabilistic Model (DDPM) for Astronomical Image Denoising
 
+### Made With NEO Agent
+
 ## Table of Contents
 1. [Mathematical Theory](#mathematical-theory)
 2. [Architecture Overview](#architecture-overview)
